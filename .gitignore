@@ -1,0 +1,4 @@
+data/calce/
+results/*.mat
+*.asv
+__pycache__/
